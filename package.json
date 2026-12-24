@@ -1,0 +1,25 @@
+{
+  "name": "todo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeuno2/Todo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Jeuno2/Todo/issues"
+  },
+  "homepage": "https://github.com/Jeuno2/Todo#readme",
+  "devDependencies": {
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
+  }
+}
